@@ -113,8 +113,8 @@
 
 ### 訓練批次預覽
 
-![訓練批次 1](train_batch0.jpg)
-![訓練批次 2](train_batch1.jpg)
+![訓練批次 1](https://github.com/11224204lbt/yolov8/blob/14e26cc4376ae17ef0c3e61aba8e1cc183aa7ad3/train_batch.jpg)
+![訓練批次 2](https://github.com/11224204lbt/yolov8/blob/14e26cc4376ae17ef0c3e61aba8e1cc183aa7ad3/train_batch1.jpg)
 
 圖：訓練時的影像與標註框（0 = angry、1 = fear、2 = happy）
 
