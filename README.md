@@ -36,37 +36,43 @@
 
 圖 1：蒐集的表情影像
 
-![03](https://github.com/11224204lbt/Chatgpt/blob/main/1.png)
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/1.png)
 
 圖 1：蒐集的 angry、happy 等表情影像
 
-步驟 2：使用 Roboflow 標註
+##### 步驟 2：使用 Roboflow 標註
 
 圖 2：Roboflow 標註畫面
 
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/2.png)
+
 圖 2：框選人臉並標記表情類別
 
-步驟 3：上傳資料集到雲端硬碟
+##### 步驟 3：上傳資料集到雲端硬碟
 
 圖 3：雲端硬碟中的資料集
 
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/4.png)
+
 圖 3：將 yolov8.zip 上傳至 Google 雲端硬碟
 
-第二階段：Google Colab 環境建置
+#### 第二階段：Google Colab 環境建置
 
-步驟 4：掛載雲端硬碟
+##### 步驟 4：掛載雲端硬碟
 
 圖 4：授權存取雲端硬碟
 
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/3.png)
+
 圖 4：允許筆記本存取 Google 雲端硬碟
 
-步驟 5：安裝套件、解壓縮資料集
+##### 步驟 5：安裝套件、解壓縮資料集
 
 安裝 ultralytics，掛載雲端硬碟後解壓縮資料集。
 
-第三階段：模型訓練
+#### 第三階段：模型訓練
 
-步驟 6：執行訓練
+##### 步驟 6：執行訓練
 
 bash
 !yolo task=detect mode=train model=yolov8x.pt data=/content/dataset/data.yaml \
@@ -74,23 +80,33 @@ bash
 
 圖 5：訓練指令
 
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/5.png)
+
 圖 5：在 Colab 執行訓練
 
 圖 6：訓練完成紀錄
 
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/8.png)
+
 圖 6：完成 100 個 epoch 的訓練
 
-第四階段：訓練結果
+#### 第四階段：訓練結果
 
 圖 7：訓練曲線
+
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/6.png)
 
 圖 7：訓練與驗證的 loss 曲線
 
 圖 8：混淆矩陣
 
+![03](https://github.com/11224204lbt/yolov8/blob/0695fc78f995cce7f950387d5f77d03b04fdb4da/7.png)
+
 圖 8：正規化混淆矩陣
 
 圖 9：PR 曲線
+
+
 
 圖 9：Precision-Recall 曲線（mAP@0.5 約 41%）
 
