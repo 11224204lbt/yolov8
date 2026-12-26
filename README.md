@@ -106,7 +106,7 @@ bash
 
 圖 9：PR 曲線
 
-
+![03](https://github.com/11224204lbt/yolov8/blob/c16e98f7972bee2271a36f0b97291ab4d21cd9d1/BoxPR_curve.svg)
 
 圖 9：Precision-Recall 曲線（mAP@0.5 約 41%）
 
