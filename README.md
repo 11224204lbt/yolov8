@@ -74,9 +74,10 @@
 
 ##### 步驟 6：執行訓練
 
-bash
+```bash
 !yolo task=detect mode=train model=yolov8x.pt data=/content/dataset/data.yaml \
   epochs=100 imgsz=640 batch=8 project=/content/drive/MyDrive/report save=True
+```
 
 圖 5：訓練指令
 
@@ -109,6 +110,13 @@ bash
 ![03](https://github.com/11224204lbt/yolov8/blob/c16e98f7972bee2271a36f0b97291ab4d21cd9d1/BoxPR_curve.svg)
 
 圖 9：Precision-Recall 曲線（mAP@0.5 約 41%）
+
+### 訓練批次預覽
+
+![訓練批次 1](train_batch0.jpg)
+![訓練批次 2](train_batch1.jpg)
+
+圖：訓練時的影像與標註框（0 = angry、1 = fear、2 = happy）
 
 遭遇問題與檢討 (Troubleshooting & Challenges)
 
