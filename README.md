@@ -36,7 +36,7 @@
 
 圖 1：蒐集的表情影像
 
-
+![03](https://github.com/11224204lbt/Chatgpt/blob/main/1.png)
 
 圖 1：蒐集的 angry、happy 等表情影像
 
